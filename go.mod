@@ -1,9 +1,9 @@
 module github.com/zondax/ledger-filecoin-go
 
-go 1.26.0
+go 1.26.10
 
 require (
-	github.com/btcsuite/btcd/btcec/v2 v2.5.0
+	github.com/btcsuite/btcd/btcec/v2 v2.5.1
 	github.com/ipsn/go-secp256k1 v0.0.0-20180726113642-9d62b9f0bc52
 	github.com/stretchr/testify v1.12.1
 	github.com/zondax/ledger-go v1.0.1
@@ -11,7 +11,7 @@ require (
 )
 
 require (
-	github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.0 // indirect
+	github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.1 // indirect
 	github.com/golang/protobuf v1.5.4 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/zondax/golem v0.30.0 // indirect
